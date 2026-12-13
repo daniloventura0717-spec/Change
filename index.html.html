@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHANGE — Comércio, Formação &amp; Serviços | Angola</title>
+  <meta name="description" content="Soluções tecnológicas completas para empresas e particulares em Angola. Criação de sites, sistemas de gestão, redes, formação profissional e comércio.">
+  
+  <!-- Open Graph para partilha no WhatsApp e Redes Sociais -->
+  <meta property="og:title" content="CHANGE — Comércio, Formação & Serviços">
+  <meta property="og:description" content="+3 Anos no Mercado Angolano. Soluções tecnológicas, formação profissional e comércio.">
+  <meta property="og:type" content="website">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#0a0a0a',
+            surface: '#141414',
+            surfaceHover: '#1c1c1c',
+            accent: '#3b82f6',
+            whatsapp: '#22c55e',
+            txt: '#f3f4f6',
+            muted: '#9ca3af'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    .font-heading { font-family: 'Syne', sans-serif; }
+    .font-body { font-family: 'DM Sans', sans-serif; }
+    
+    .hero-pattern {
+      background-image: 
+        radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 85% 40%, rgba(59, 130, 246, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 50% 90%, rgba(96, 165, 250, 0.06) 0%, transparent 45%);
+    }
+
+    .grain { position: relative; }
+    .grain::before {
+      content: ''; position: fixed; inset: 0; opacity: 0.025; pointer-events: none; z-index: 100;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Esconder scrollbar na navegação mobile mantendo o scroll */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="font-body bg-bg text-txt antialiased selection:bg-accent selection:text-white">
+  <div class="min-h-screen grain hero-pattern flex flex-col">
+
+    <!-- Navegação -->
+    <header class="sticky top-0 z-50 bg-bg/85 backdrop-blur-xl border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-4">
+        <a href="#" class="font-heading font-extrabold text-2xl tracking-tight text-accent shrink-0">
+          CHANGE
+        </a>
+        
+        <nav class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-1">
+          <a href="#servicos" class="px-3 py-1.5 text-sm font-medium text-txt/80 hover:text-accent hover:bg-white/5 rounded-lg transition-colors whitespace-nowrap">Serviços</a>
+          <a href="#formacao" class="px-3 py-1.5 text-sm font-medium text-txt/80 hover:text-accent hover:bg-white/5 rounded-lg transition-colors whitespace-nowrap">Formação</a>
+          <a href="#comercio" class="px-3 py-1.5 text-sm font-medium text-txt/80 hover:text-accent hover:bg-white/5 rounded-lg transition-colors whitespace-nowrap">Comércio</a>
+          <a href="#portfolio" class="px-3 py-1.5 text-sm font-medium text-txt/80 hover:text-accent hover:bg-white/5 rounded-lg transition-colors whitespace-nowrap">Portfólio</a>
+          <a href="#sobre" class="px-3 py-1.5 text-sm font-medium text-txt/80 hover:text-accent hover:bg-white/5 rounded-lg transition-colors whitespace-nowrap">Sobre</a>
+          <a href="#contactos" class="hidden md:inline-flex items-center gap-1.5 ml-2 px-4 py-1.5 text-sm font-semibold bg-accent hover:bg-blue-600 text-white rounded-lg transition-colors whitespace-nowrap">
+            Contactar
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-6 pt-16 pb-20 sm:pt-24 sm:pb-24 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-semibold tracking-widest uppercase mb-6">
+        <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+        +3 Anos no Mercado Angolano
+      </div>
+      
+      <h1 class="font-heading font-extrabold text-5xl sm:text-7xl tracking-tight mb-4 text-white">
+        CHANGE
+      </h1>
+      <p class="font-heading font-semibold text-xl sm:text-2xl text-accent mb-6">
+        Comércio, Formação &amp; Serviços
+      </p>
+      <p class="max-w-2xl mx-auto text-muted text-base sm:text-lg leading-relaxed mb-10">
+        Soluções tecnológicas completas para empresas e particulares em Angola. Transformamos desafios em oportunidades com rigor, inovação e suporte dedicado.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://wa.me/244972577853?text=Ol%C3%A1%20CHANGE!%20Gostaria%20de%20saber%20mais%20sobre%20os%20vossos%20servi%C3%A7os." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-whatsapp hover:bg-green-600 text-black font-bold text-sm sm:text-base transition-all shadow-lg shadow-green-500/20">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          Falar no WhatsApp
+        </a>
+        <a href="#servicos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-surface hover:bg-surfaceHover border border-white/10 text-white font-semibold text-sm sm:text-base transition-all">
+          Explorar Soluções
+          <i data-lucide="arrow-down" class="w-4 h-4 text-accent"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-6xl mx-auto px-6 space-y-24 pb-24 flex-1">
+
+      <!-- Secção: Serviços -->
+      <section id="servicos" class="scroll-mt-24">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+          <div>
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-10 h-10 rounded-xl bg-accent/15 flex items-center justify-center">
+                <i data-lucide="settings" class="w-5 h-5 text-accent"></i>
+              </div>
+              <h2 class="font-heading font-bold text-3xl text-white">Serviços Tecnológicos</h2>
+            </div>
+            <p class="text-muted text-sm sm:text-base">Assistência técnica, infraestruturas e desenvolvimento digital à medida do seu negócio.</p>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" id="grid-servicos"></div>
+      </section>
+
+      <!-- Secção: Formação -->
+      <section id="formacao" class="scroll-mt-24">
+        <div class="mb-10">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-10 h-10 rounded-xl bg-accent/15 flex items-center justify-center">
+              <i data-lucide="graduation-cap" class="w-5 h-5 text-accent"></i>
+            </div>
+            <h2 class="font-heading font-bold text-3xl text-white">Formação Profissional</h2>
+          </div>
+          <p class="text-muted text-sm sm:text-base">Cursos práticos focados nas exigências reais do mercado de trabalho angolano.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5" id="grid-formacao"></div>
+      </section>
+
+      <!-- Secção: Comércio -->
+      <section id="comercio" class="scroll-mt-24">
+        <div class="mb-10">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-10 h-10 rounded-xl bg-accent/15 flex items-center justify-center">
+              <i data-lucide="shopping-bag" class="w-5 h-5 text-accent"></i>
+            </div>
+            <h2 class="font-heading font-bold text-3xl text-white">Comércio Geral</h2>
+          </div>
+          <p class="text-muted text-sm sm:text-base">Produtos selecionados com garantia de qualidade e preços competitivos.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5" id="grid-comercio"></div>
+      </section>
+
+      <!-- Secção: Portfólio -->
+      <section id="portfolio" class="scroll-mt-24">
+        <div class="mb-10">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-10 h-10 rounded-xl bg-accent/15 flex items-center justify-center">
+              <i data-lucide="briefcase" class="w-5 h-5 text-accent"></i>
+            </div>
+            <h2 class="font-heading font-bold text-3xl text-white">Portfólio de Projetos</h2>
+          </div>
+          <p class="text-muted text-sm sm:text-base">Alguns dos sistemas, redes e soluções implementadas para os nossos clientes.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="grid-portfolio"></div>
+      </section>
+
+      <!-- Secção: Sobre -->
+      <section id="sobre" class="scroll-mt-24">
+        <div class="flex items-center gap-3 mb-8">
+          <div class="w-10 h-10 rounded-xl bg-accent/15 flex items-center justify-center">
+            <i data-lucide="info" class="w-5 h-5 text-accent"></i>
+          </div>
+          <h2 class="font-heading font-bold text-3xl text-white">Sobre a CHANGE</h2>
+        </div>
+        
+        <div class="bg-surface border border-white/10 rounded-2xl p-6 sm:p-10 grid md:grid-cols-2 gap-8 items-start">
+          <div class="space-y-6">
+            <div>
+              <h3 class="font-heading font-semibold text-xl text-accent mb-2">Quem Somos</h3>
+              <p class="text-muted leading-relaxed text-sm sm:text-base">
+                A CHANGE é uma empresa angolana de comércio, formação e serviços tecnológicos que há mais de 3 anos se dedica a transformar negócios através de soluções inovadoras. Somos especializados em comércio de produtos, programas de capacitação profissional e serviços técnicos de excelência.
+              </p>
+            </div>
+            <div>
+              <h3 class="font-heading font-semibold text-xl text-accent mb-2">Nossa Missão</h3>
+              <p class="text-muted leading-relaxed text-sm sm:text-base">
+                Fornecer soluções tecnológicas completas e acessíveis para empresas e particulares em Angola, capacitando profissionais através de formação de qualidade e gerando oportunidades de negócio sustentáveis.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-bg/60 border border-white/5 rounded-xl p-6">
+            <h3 class="font-heading font-semibold text-xl text-white mb-4">Por Que Escolher a CHANGE?</h3>
+            <ul class="space-y-3.5 text-muted text-sm sm:text-base">
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                <span>Experiência comprovada de mais de 3 anos no mercado angolano</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                <span>Equipa técnica especializada e dedicada</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                <span>Soluções personalizadas conforme as suas necessidades</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                <span>Suporte técnico rápido e profissional</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-accent shrink-0 mt-0.5"></i>
+                <span>Preços competitivos e qualidade garantida</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Secção: Contactos -->
+      <section id="contactos" class="scroll-mt-24">
+        <div class="bg-gradient-to-br from-surface to-bg border border-accent/20 rounded-2xl p-8 sm:p-12 text-center">
+          <h2 class="font-heading font-bold text-3xl sm:text-4xl text-white mb-4">Pronto para avançar com o seu projeto?</h2>
+          <p class="text-muted max-w-xl mx-auto mb-8">
+            Entre em contacto connosco diretamente pelo WhatsApp ou chamada telefónica para solicitar um orçamento gratuito ou inscrever-se numa formação.
+          </p>
+          
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
+            <a href="https://wa.me/244972577853?text=Ol%C3%A1%20CHANGE!%20Vim%20atrav%C3%A9s%20do%20website%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-whatsapp hover:bg-green-600 text-black font-bold transition-all">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              WhatsApp: +244 972 577 853
+            </a>
+            <a href="tel:+244972577853" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-surface hover:bg-surfaceHover border border-white/10 text-white font-semibold transition-all">
+              <i data-lucide="phone" class="w-5 h-5 text-accent"></i>
+              Ligar Agora
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-muted pt-6 border-t border-white/5">
+            <span class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-accent"></i> Angola</span>
+            <span class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-accent"></i> Seg – Sáb: 08h00 às 18h00</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="border-t border-white/10 py-8 px-6 text-center text-muted text-sm bg-bg/90">
+      <p>© <span id="current-year">2026</span> <span class="text-accent font-semibold">CHANGE</span> — Comércio, Formação &amp; Serviços · Angola</p>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/244972577853?text=Ol%C3%A1%20CHANGE!%20Preciso%20de%20ajuda." target="_blank" rel="noopener noreferrer" aria-label="Contactar via WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-whatsapp hover:bg-green-500 text-black flex items-center justify-center shadow-xl shadow-green-500/25 hover:scale-105 transition-transform">
+      <i data-lucide="message-circle" class="w-7 h-7"></i>
+    </a>
+
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = '244972577853';
+
+    function createWhatsAppLink(message) {
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    const data = {
+      servicos: [
+        { 
+          icon: 'globe', 
+          title: 'Criação de Sites', 
+          desc: 'Sites profissionais, rápidos e responsivos para destacar o seu negócio na internet.',
+          cta: 'Pedir Orçamento',
+          msg: 'Olá CHANGE! Gostaria de pedir um orçamento para Criação de Sites.'
+        },
+        { 
+          icon: 'database', 
+          title: 'Sistemas de Gestão', 
+          desc: 'Softwares personalizados para faturas, stocks e controlo administrativo da sua empresa.',
+          cta: 'Solicitar Demonstração',
+          msg: 'Olá CHANGE! Tenho interesse num Sistema de Gestão para a minha empresa.'
+        },
+        { 
+          icon: 'network', 
+          title: 'Redes Corporativas', 
+          desc: 'Instalação, cabeamento estruturado e configuração segura de redes de computadores.',
+          cta: 'Pedir Orçamento',
+          msg: 'Olá CHANGE! Preciso de orçamento para instalação/configuração de Redes Corporativas.'
+        },
+        { 
+          icon: 'file-text', 
+          title: 'Digitalização & Trabalhos', 
+          desc: 'Formatação, digitação e digitalização de trabalhos do ensino de base, médio e universitário.',
+          cta: 'Encomendar Serviço',
+          msg: 'Olá CHANGE! Gostaria de solicitar um serviço de Digitalização/Formatação de Documentos.'
+        },
+        { 
+          icon: 'monitor', 
+          title: 'Instalação Windows & Software', 
+          desc: 'Formatação, instalação e otimização de sistemas operativos Windows e pacotes Office.',
+          cta: 'Agendar Assistência',
+          msg: 'Olá CHANGE! Preciso de assistência para instalação/configuração de Windows.'
+        },
+        { 
+          icon: 'camera', 
+          title: 'Câmeras de Segurança (CCTV)', 
+          desc: 'Instalação completa de sistemas de videovigilância com acesso remoto pelo telemóvel.',
+          cta: 'Pedir Orçamento',
+          msg: 'Olá CHANGE! Gostaria de um orçamento para Câmeras de Segurança.'
+        }
+      ],
+      formacao: [
+        { 
+          icon: 'server', 
+          title: 'Redes no VirtualBox', 
+          desc: 'Aprenda na prática a configurar servidores, sub-redes e ambientes virtuais.',
+          cta: 'Inscrever-me no Curso',
+          msg: 'Olá CHANGE! Gostaria de obter informações e inscrever-me na formação de Redes no VirtualBox.'
+        },
+        { 
+          icon: 'table', 
+          title: 'Excel Básico ao Avançado', 
+          desc: 'Domine fórmulas, tabelas dinâmicas e dashboards essenciais para o mercado de trabalho.',
+          cta: 'Inscrever-me no Curso',
+          msg: 'Olá CHANGE! Gostaria de obter informações sobre o curso de Excel Básico ao Avançado.'
+        },
+        { 
+          icon: 'code', 
+          title: 'Programação Web', 
+          desc: 'Crie sites modernos do zero aprendendo HTML, CSS, JavaScript e boas práticas.',
+          cta: 'Inscrever-me no Curso',
+          msg: 'Olá CHANGE! Tenho interesse na formação de Programação Web.'
+        },
+        { 
+          icon: 'phone-call', 
+          title: 'Atendimento & Call Center', 
+          desc: 'Formação profissional em comunicação eficaz, gestão de clientes e técnicas de suporte.',
+          cta: 'Inscrever-me no Curso',
+          msg: 'Olá CHANGE! Gostaria de informações sobre o curso de Call Center.'
+        }
+      ],
+      comercio: [
+        { 
+          icon: 'smartphone', 
+          title: 'Compra e Venda de Telemóveis', 
+          desc: 'Dispositivos móveis novos e seminovos verificados com os melhores preços do mercado.',
+          tag: 'Tecnologia',
+          cta: 'Consultar Modelos',
+          msg: 'Olá CHANGE! Gostaria de ver os telemóveis disponíveis e preços.'
+        },
+        { 
+          icon: 'flame', 
+          title: 'Venda de Sacos de Carvão', 
+          desc: 'Carvão vegetal selecionado de alta durabilidade para uso doméstico, restaurantes e eventos.',
+          tag: 'Abastecimento',
+          cta: 'Encomendar Agora',
+          msg: 'Olá CHANGE! Gostaria de saber o preço e disponibilidade de Sacos de Carvão.'
+        }
+      ],
+      portfolio: [
+        { 
+          icon: 'network', 
+          title: 'Rede Corporativa Bancária', 
+          desc: 'Implementação de rede segura com redundância para instituição financeira em Luanda. 50+ estações de trabalho.', 
+          image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=350&fit=crop' 
+        },
+        { 
+          icon: 'globe', 
+          title: 'Portal E-commerce', 
+          desc: 'Desenvolvimento de plataforma de vendas online com gestão de catálogo para mais de 1.000 produtos.', 
+          image: 'https://images.unsplash.com/photo-1460925895917-aaf4b51bada2?w=600&h=350&fit=crop' 
+        },
+        { 
+          icon: 'database', 
+          title: 'Sistema de Gestão Hospitalar', 
+          desc: 'Sistema completo de gestão de pacientes, consultas e inventário médico para unidade privada.', 
+          image: 'https://images.unsplash.com/photo-1576091160550-112173f7f869?w=600&h=350&fit=crop' 
+        },
+        { 
+          icon: 'server', 
+          title: 'Infraestrutura VirtualBox', 
+          desc: 'Configuração de ambiente virtualizado para laboratório de formação com 20+ máquinas virtuais.', 
+          image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=350&fit=crop' 
+        },
+        { 
+          icon: 'shield', 
+          title: 'Rede de Videovigilância', 
+          desc: 'Instalação de sistema de câmeras IP com monitoramento remoto para empresa de logística.', 
+          image: 'https://images.unsplash.com/photo-1516298351-8f219dc8148b?w=600&h=350&fit=crop' 
+        },
+        { 
+          icon: 'code', 
+          title: 'Aplicação Web Customizada', 
+          desc: 'Desenvolvimento de sistema de gestão de inventário com interface moderna e responsiva.', 
+          image: 'https://images.unsplash.com/photo-1633356713697-9bcd45742d4d?w=600&h=350&fit=crop' 
+        }
+      ]
+    };
+
+    function renderAllSections() {
+      ['servicos', 'formacao', 'comercio', 'portfolio'].forEach(section => {
+        const grid = document.getElementById('grid-' + section);
+        grid.innerHTML = '';
+        
+        data[section].forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'flex flex-col justify-between bg-surface border border-white/10 rounded-2xl overflow-hidden hover:border-accent/40 hover:-translate-y-1 transition-all duration-300';
+          
+          const imageHtml = item.image 
+            ? `<div class="relative h-44 bg-neutral-900 overflow-hidden">
+                 <img src="${item.image}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" onerror="this.parentElement.style.display='none';">
+               </div>` 
+            : '';
+
+          const tagHtml = item.tag 
+            ? `<span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-accent/10 text-accent">${item.tag}</span>` 
+            : '';
+
+          const ctaHtml = item.cta 
+            ? `<div class="pt-4 mt-4 border-t border-white/5">
+                 <a href="${createWhatsAppLink(item.msg)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-blue-400 transition-colors">
+                   <span>${item.cta}</span>
+                   <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                 </a>
+               </div>` 
+            : '';
+
+          card.innerHTML = `
+            <div>
+              ${imageHtml}
+              <div class="p-6 pb-2">
+                <div class="flex items-center justify-between mb-4">
+                  <div class="w-10 h-10 rounded-xl bg-accent/10 flex items-center justify-center">
+                    <i data-lucide="${item.icon}" class="w-5 h-5 text-accent"></i>
+                  </div>
+                  ${tagHtml}
+                </div>
+                <h3 class="font-heading font-semibold text-lg text-white mb-2">${item.title}</h3>
+                <p class="text-muted text-sm leading-relaxed">${item.desc}</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              ${ctaHtml}
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      });
+
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+      lucide.createIcons();
+    }
+
+    renderAllSections();
+  </script>
+</body>
+</html>
